@@ -1,20 +1,18 @@
 # I'm an AI product leader who takes new products from first idea to scale.
 
-I'm Will Kendall, and I have spent 13+ years building products from first idea to scale. This profile covers two runnable AI project write-ups in this GitHub account and my work at HOPE International and my last company.
+I build agents, evals, and harnesses hands-on.
 
-## What is in this GitHub
+## Projects
 
-Both use synthetic or fictional data, and I have not run either one on live traffic.
+- [AgentOS](https://github.com/dubyak/AgentOS): a local-first backlog and execution harness for running coding agents (Claude Code, Codex, Cursor, and OpenClaw), with Git worktrees, approval gates, and a workbench for reviewing diffs and tests.
+- [agent-harness-spec](https://github.com/dubyak/agent-harness-spec): a written contract and runnable toy for personal AI agents. Memory, tasks, and approvals live in one Markdown vault, outbound actions stay blocked until you approve them, and one definition generates Claude Code and Codex config.
+- [evals-case-study](https://github.com/dubyak/evals-case-study): a start-to-finish eval of a support-ticket triage model on synthetic data. It caught a keyword baseline that missed every implicit hazard (8 of 8) on an 80-ticket held-out set, in time to stop unattended routing and recommend a stage-gated assistive pilot.
+- [soccer-training](https://github.com/dubyak/soccer-training): a mobile-first kids' soccer training web app, with 46 drills, timers, saved scores, and team leaderboards.
 
-- A spec for agent memory and approvals with a runnable toy. The spec stores agent memory, tasks, and approvals in markdown files so sending requires approval. You can run the toy locally on fictional files to test tasks and approvals.
-- A support-ticket triage eval case study with a notebook. The case study uses synthetic support tickets to show how error analysis and judge alignment inform a ship decision. You can run the notebook locally to inspect the error analysis and judge alignment on those tickets.
+## Background
 
-## Experience
+- I advise ThoughtCap, an AI engineering firm, on product and growth (Strategy Consultant, 2026-present).
+- At my last company I was Product Lead, AI Agents. I took the first customer-facing AI agent from concept to a live pilot in Kenya. About 82% of registered customers completed onboarding and got a loan decision, and about 60% came back within 30 days. I led the squad that built the agent platform and eval set, and I built the eval set hands-on.
+- At HOPE International I led a team of 20+. The savings-group work reached nearly 2 million households, and my team ran a ~$5M operations budget within an $11M department.
 
-At HOPE International, I led a team of 20+ and grew the partnership team from 3 to 13. The savings-group work reached nearly 2 million households. The department budget was $11M. About $5M of that was my own OpEx budget, which included agriculture and savings-group grant funding my team administered.
-
-At my last company, I was Product Lead, AI Agents. I led the cross-functional squad that took our first customer-facing AI agent from concept to a live pilot in Kenya. About 82% of registered customers completed onboarding and got a loan decision, and about 60% came back within 30 days. Those results unlocked budget, headcount, and a model-agnostic agent platform with offline evals, experiments, and monitoring across markets. I also took eval tooling through compliance approval.
-
-When we built the agent platform and eval set for the customer service agent, I was the PM leading the squad. I also built the eval set hands-on. I managed the engineering contractors, the cross-functional team, and internal engineers. I coached my cross-functional teammates on AI, evals, and agents.
-
-For the last two years I have worked hands-on with LLMs daily: agents, evals, observability.
+Reach me on [LinkedIn](https://www.linkedin.com/in/wwkendall).
