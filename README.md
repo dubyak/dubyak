@@ -1,7 +1,5 @@
 # I'm an AI product leader who takes new products from first idea to scale.
 
-I build agents, evals, and harnesses hands-on.
-
 ## Projects
 
 - [AgentOS](https://github.com/dubyak/AgentOS): a local-first backlog and execution harness for running coding agents (Claude Code, Codex, Cursor, and OpenClaw), with Git worktrees, approval gates, and a workbench for reviewing diffs and tests.
