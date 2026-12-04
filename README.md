@@ -10,10 +10,88 @@ I pair product and org leadership with hands-on work in agents, evals, and harne
 
 ## Projects
 
-- [**evals-case-study**](https://github.com/dubyak/evals-case-study): a start-to-finish eval of a support-ticket triage model on synthetic data. Caught a keyword baseline that missed every implicit hazard (8 of 8) on an 80-ticket held-out set, in time to stop unattended routing and recommend a stage-gated assistive pilot.
-- [**agent-harness-spec**](https://github.com/dubyak/agent-harness-spec): a written contract and runnable prototype for personal AI agents. Memory, tasks, and approvals live in one Markdown vault, outbound actions stay blocked until you approve them, and one definition generates Claude Code and Codex config.
-- [**AgentOS**](https://github.com/dubyak/AgentOS): a local-first backlog and execution harness for running coding agents (Claude Code, Codex, Cursor, and OpenClaw), with Git worktrees, approval gates, and a workbench for reviewing diffs and tests.
-- [**soccer-training**](https://github.com/dubyak/soccer-training): a mobile-first kids' soccer training web app, with 46 drills, timers, saved scores, and team leaderboards.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dubyak/evals-case-study">
+        <img src="https://raw.githubusercontent.com/dubyak/evals-case-study/main/docs/images/ship-bar-results.png" alt="Oak and Parcel triage evals ship bar results" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/dubyak/evals-case-study">evals-case-study</a></strong>
+      <br />
+      Start-to-finish eval of a support-ticket triage model on synthetic data. Caught a keyword baseline that missed every implicit hazard (8 of 8) on an 80-ticket held-out set, in time to stop unattended routing and recommend a stage-gated assistive pilot.
+      <br />
+      <sub>Python · Jupyter · Error Analysis · Judge Calibration</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dubyak/AgentOS">
+        <img src="https://raw.githubusercontent.com/dubyak/AgentOS/main/docs/images/workbench.png" alt="AgentOS Flight Deck workbench" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/dubyak/AgentOS">AgentOS</a></strong>
+      <br />
+      Local-first backlog and execution harness for running coding agents (Claude Code, Codex, Cursor, and OpenClaw), with Git worktrees, approval gates, and a workbench for reviewing diffs and tests.
+      <br />
+      <sub>TypeScript · Fastify · SQLite · Playwright</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dubyak/business-partner-demo">
+        <img src="https://raw.githubusercontent.com/dubyak/business-partner-demo/main/docs/images/architecture.svg" alt="Business Partner AI multi-agent architecture" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/dubyak/business-partner-demo">business-partner-demo</a></strong>
+      <br />
+      Multi-agent AI business advisor prototype for small business owners: bilingual chat UI, Claude Vision storefront photo analysis, demo loan and servicing flows, and Langfuse tracing.
+      <br />
+      <sub>Python · FastAPI · LangGraph · Supabase · Langfuse</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dubyak/agent-harness-spec">
+        <img src="https://raw.githubusercontent.com/dubyak/agent-harness-spec/main/docs/images/architecture.png" alt="Agent harness spec architecture" height="200" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/dubyak/agent-harness-spec">agent-harness-spec</a></strong>
+      <br />
+      Written contract and runnable prototype for personal AI agents. Memory, tasks, and approvals live in one Markdown vault, outbound actions stay blocked in code until approved, and one definition generates Claude Code and Codex config.
+      <br />
+      <sub>Python · Markdown Vault · Claude Code · Codex</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/dubyak/soccer-training">
+        <img src="https://raw.githubusercontent.com/dubyak/soccer-training/main/docs/images/showcase.png" alt="Soccer Training mobile screens" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/dubyak/soccer-training">soccer-training</a></strong>
+      <br />
+      Mobile-first kids' soccer training web app, with 46 drills, timers, saved scores, optional Supabase accounts, and weekly team leaderboards.
+      <br />
+      <sub>Vanilla JS · Supabase · Docker · Nginx</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Start here</h3>
+      <p>
+        <strong>Want to see how I evaluate AI systems?</strong><br />
+        Start with <a href="https://github.com/dubyak/evals-case-study">evals-case-study</a>.
+      </p>
+      <p>
+        <strong>Interested in agent harnesses and safety controls?</strong><br />
+        Check out <a href="https://github.com/dubyak/AgentOS">AgentOS</a> and <a href="https://github.com/dubyak/agent-harness-spec">agent-harness-spec</a>.
+      </p>
+      <p>
+        <strong>Looking for a full multi-agent product prototype?</strong><br />
+        Browse <a href="https://github.com/dubyak/business-partner-demo">business-partner-demo</a>.
+      </p>
+      <p>
+        <strong>Just here for a fun side project?</strong><br />
+        Try <a href="https://github.com/dubyak/soccer-training">soccer-training</a> (runs locally in seconds with zero setup).
+      </p>
+    </td>
+  </tr>
+</table>
 
 ## Background
 
